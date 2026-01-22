@@ -1,0 +1,22 @@
+# Python environments
+venv/
+.venv/
+env/
+python-env/
+__pycache__/
+*.pyc
+
+# Datasets
+*.csv
+mnist_train.csv
+mnist_test.csv
+
+# Generated Results
+*.png
+Task1_results.txt
+Task2_results.txt
+Task3_results.txt
+mnist_cnn.pth
+
+# System
+.DS_Store

@@ -1,0 +1,46 @@
+CorrelationId: b5bb2884-ffdb-46e4-87c3-53eb2f9b79e7
+UTC DateTime: 01/13/2026 16:01:51
+
+The following files/folders have not been downloaded
+0. Task3/.venv/Lib/site-packages/numpy/_pyinstaller/__init__.py
+1. Task3/.venv/Lib/site-packages/numpy/_pyinstaller/__init__.pyi
+2. Task3/.venv/Lib/site-packages/numpy/core/__init__.pyi
+3. Task3/.venv/Lib/site-packages/numpy/core/_dtype.pyi
+4. Task3/.venv/Lib/site-packages/numpy/core/_dtype_ctypes.pyi
+5. Task3/.venv/Lib/site-packages/numpy/fft/tests/__init__.py
+6. Task3/.venv/Lib/site-packages/numpy/lib/tests/__init__.py
+7. Task3/.venv/Lib/site-packages/numpy/linalg/tests/__init__.py
+8. Task3/.venv/Lib/site-packages/numpy/ma/tests/__init__.py
+9. Task3/.venv/Lib/site-packages/numpy/matrixlib/tests/__init__.py
+10. Task3/.venv/Lib/site-packages/numpy/polynomial/tests/__init__.py
+11. Task3/.venv/Lib/site-packages/numpy/random/tests/__init__.py
+12. Task3/.venv/Lib/site-packages/numpy/random/tests/data/__init__.py
+13. Task3/.venv/Lib/site-packages/numpy/testing/_private/__init__.py
+14. Task3/.venv/Lib/site-packages/numpy/testing/_private/__init__.pyi
+15. Task3/.venv/Lib/site-packages/numpy/testing/tests/__init__.py
+16. Task3/.venv/Lib/site-packages/numpy/tests/__init__.py
+17. Task3/.venv/Lib/site-packages/numpy/typing/tests/__init__.py
+18. Task3/.venv/Lib/site-packages/numpy/py.typed
+19. Task3/.venv/Lib/site-packages/numpy-2.3.5.dist-info/REQUESTED
+20. Task3/.venv/Lib/site-packages/pip/_internal/operations/__init__.py
+21. Task3/.venv/Lib/site-packages/pip/_internal/operations/build/__init__.py
+22. Task3/.venv/Lib/site-packages/pip/_internal/resolution/__init__.py
+23. Task3/.venv/Lib/site-packages/pip/_internal/resolution/legacy/__init__.py
+24. Task3/.venv/Lib/site-packages/pip/_internal/resolution/resolvelib/__init__.py
+25. Task3/.venv/Lib/site-packages/pip/_internal/utils/__init__.py
+26. Task3/.venv/Lib/site-packages/pip/_vendor/cachecontrol/py.typed
+27. Task3/.venv/Lib/site-packages/pip/_vendor/certifi/py.typed
+28. Task3/.venv/Lib/site-packages/pip/_vendor/dependency_groups/py.typed
+29. Task3/.venv/Lib/site-packages/pip/_vendor/distro/py.typed
+30. Task3/.venv/Lib/site-packages/pip/_vendor/idna/py.typed
+31. Task3/.venv/Lib/site-packages/pip/_vendor/packaging/py.typed
+32. Task3/.venv/Lib/site-packages/pip/_vendor/platformdirs/py.typed
+33. Task3/.venv/Lib/site-packages/pip/_vendor/pyproject_hooks/py.typed
+34. Task3/.venv/Lib/site-packages/pip/_vendor/resolvelib/py.typed
+35. Task3/.venv/Lib/site-packages/pip/_vendor/rich/py.typed
+36. Task3/.venv/Lib/site-packages/pip/_vendor/truststore/py.typed
+37. Task3/.venv/Lib/site-packages/pip/_vendor/urllib3/contrib/__init__.py
+38. Task3/.venv/Lib/site-packages/pip/_vendor/urllib3/contrib/_securetransport/__init__.py
+39. Task3/.venv/Lib/site-packages/pip/_vendor/urllib3/packages/__init__.py
+40. Task3/.venv/Lib/site-packages/pip/_vendor/urllib3/packages/backports/__init__.py
+41. Task3/.venv/Lib/site-packages/pip-25.3.dist-info/REQUESTED
